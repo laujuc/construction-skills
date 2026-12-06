@@ -1,28 +1,7 @@
 ---
 name: stairs-vertical-circulation
-description: >
-  Stairs, ramps and lifts (Treppen, Rampen, Aufzüge) for DACH design — stair
-  set-out from OKFF-to-OKFF height, Steigungsverhältnis 2s+a=60–65 cm
-  (Schrittmaß/Blondel), tread ≥26 cm, rise ≤19(–21) cm as German practice
-  values (VERIFY against DIN 18065 current), lichte Durchgangshöhe ≥2.00 m (design 2.10 m),
-  floor-opening length algorithm, winder and spindle-stair geometry after
-  DIN 18065:2020-08 (Lauflinie, walking zone, usable width, headroom), flight/Podest/door rules (no door onto flight, Podest
-  ≥ door width, escape width ≥1.00 m per digested MBO/LBO), type selection
-  tree (straight/L/U-Halbwendung/winders/Spindeltreppe), structural forms
-  (Laufplatte slab, landing-beam, cantilever, folded plate, spine, precast,
-  steel, timber), EC2 preliminary design (C20/25 + B500, EN 1991-1-1 stair
-  loads 3.0 kN/m² + 2.0 kN point, slenderness bound, anchorage tables,
-  re-entrant corner, Arbeitsfugen), seismic stair-brace/short-column, stair
-  acoustics (DIN 4109-32 bearing table 63→35 dB, Trennfuge ≥30 mm, DIN 8989
-  shaft masses ≥410–740 kg/m²), fire/escape function (notwendige Treppe,
-  enclosure walls by Gebäudeklasse, 0.5/1.0 m² vents, 35 m,
-  Sicherheitstreppenraum), ramps (DIN 18040 gradients, VERIFY), two-sided
-  handrails ≥90 cm, 12 cm sphere child-safety (VERIFY), lifts per
-  EN 81-1/ISO 8100-30 (cars 320–1000 kg, pit 1.4–2.5 m, headroom 3.6–4.4 m,
-  machine-room vs MRL, firefighter lift EN 81-72, fire mode EN 81-73,
-  platform lift EN 81-41), traffic heuristics, stair+lift core coordination
-  order, FreeCAD Arch Stairs / Arch.makeStairs recipe with BoundBox
-  rotation-convention check. Planning and verification aid — not an approval.
+description: >-
+  Use for stair, ramp, lift, and vertical circulation design: DIN 18065 geometry, occupants, clearances, guarding, structure, fire egress, acoustics, and lifts.
 ---
 
 # Stairs and Vertical Circulation (Treppen, Rampen, Aufzüge) — DACH Practice Skill

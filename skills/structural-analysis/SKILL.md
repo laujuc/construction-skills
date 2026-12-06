@@ -1,23 +1,7 @@
 ---
 name: structural-analysis
-description: >
-  Statics and load-bearing verification workflow (Baustatik / Nachweisführung) for DACH/Eurocode
-  practice: actions EN 1991 (dead load with digested unit weights, imposed loads by category A–E/T/Z,
-  snow zones with altitude formulas, wind zones and exposure with digested qp/cpe values, temperature,
-  snow drift and slip, maintenance loads), combinations EN 1990 (ULS γG 1.35/1.0, γQ 1.5, full
-  ψ0/ψ1/ψ2 table, EQU 1.1/0.9, SLS characteristic/frequent/quasi-permanent, accidental and fire noted),
-  equivalent frame/beam analysis, Gerber-beam layout rules, influence-line load arrangement, moment
-  redistribution (δ = 0.85, B500A 15 % / B500B 30 %, δmin = 0.64 + 0.8·x/d), span/depth and l/d rules,
-  slab systems (one-way, two-way with Pieper/Martens-type coefficients, flat slab + punching), beam design
-  incl. shear stirrup selection (VRd,c, truss model, cotθ, smax), T-beam effective flange widths, columns
-  with slenderness λ/λlim and second-order (ei, e2, curvature), buckling curves χ and lateral-torsional
-  buckling χLT chain (steel), timber verification σ/fd ≤ 1 with kmod, bracing/stability logic (sway check,
-  affine wall distribution, imperfection loads), retaining structures (active/passive/rest earth pressure,
-  design-case selection, GLS terms, overturning/sliding/bearing trio), ground-bearing checks (DIN 1054
-  simplified σE,d ≤ σR,d), crack width wk ≤ 0.3 mm bar-limitation method, fire/accidental combinations
-  (ψfi), failure patterns and a fully checked workflow — with five fully worked numeric examples from
-  German practice (two-span slab with redistribution, T-beam office girder, slender column, isolated
-  footing, timber beam + steel LTB check).
+description: >-
+  Use for EN 1990/1991 actions and combinations, snow and wind, beams, slabs, columns, foundations, Eurocode checks, and DACH National Annex values.
 ---
 
 # Structural Analysis — Load-Bearing Verification Workflow (DACH / Eurocode practice)

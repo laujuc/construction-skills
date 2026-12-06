@@ -1,23 +1,7 @@
 ---
 name: building-materials
-description: >
-  Baustoffe selection and verification for DACH/European construction: cement
-  (EN 197-1/-5 types, strength classes 22.5-52.5, composition, special properties
-  LH/SR/na/FE/SE), concrete (EN 206/DIN 1045-2 classes C8/10-C100/115, consistency
-  F/C/S/SF/PJ/PL/VF/SR, exposure classes X0/XC/XD/XS/XF/XA/XM with max w/z,
-  min cement, min class, min air, cover; k-value SCM crediting; mix-design
-  procedure; SCC/UHPC), mortar (EN 998, MG groups, DM/LM), masonry units (Hochlochziegel
-  HF/DF, Kalksandstein, Porenbeton, Leichtbeton; fmk design strength tables; EC6 NA),
-  structural steel (S235-S700, EN 10025/10210/10219), reinforcement (B400/B500A/B,
-  DIN 488, bar areas), timber (C14-C40, D30-D70, GL24h-GL36h, f_mk/E/kmod/kdef,
-  DIN 68800 use classes), gypsum and lime binders, insulation materials (EN 13162-13171
-  lambda classes, lambda_D to lambda_B), glass (EN 572 types, DIN 18008 fck 45/70/120),
-  bitumen/asphalt, polymers and sealants, durability (carbonation, chloride,
-  sulfate, ASR, freeze-thaw, alkali, wood decay), product marks (CE under CPR
-  305/2011, DoP, abZ/ZiE, U-Zeichen, Bauregelliste), recycled and secondary raw
-  materials (RC aggregate types, clinker factor, CSC/CCC labels, carbon textile),
-  and consolidated material property tables (lambda/rho/mu/cp, unit weights,
-  E-moduli, alpha-T) for structural and building-physics-thermal-moisture calculation.
+description: >-
+  Use for concrete, masonry, steel, timber, insulation, glass, durability, CE marks, material classes, moisture, fire performance, and product selection.
 ---
 
 # Building Materials (Baustoffe) — Selection and Verification

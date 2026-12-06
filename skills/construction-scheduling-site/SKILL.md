@@ -1,40 +1,7 @@
 ---
 name: construction-scheduling-site
-description: >
-  Bauablauf & Baustellenorganisation for residential builds in the DACH region:
-  the standard sequence for a house (Baustelleneinrichtung → excavation/
-  Baugrube → Kellersohlplatte/substructure → shell/Rohbau per storey → roof &
-  weather-tight → fit-out/Ausbau → Abnahme) with typical phase durations;
-  duration estimation from digested crew-productivity tables (LSA
-  Lohnstundenaufwandswerte: formwork h/m², rebar h/t, concrete h/m³ per unit,
-  derived m²/day crew outputs, 9-h-day convention); LSA/Gantt bar-chart
-  practice and the schedule-plan ladder (Meilenstein-, Rahmen-, Grob-,
-  General-, Koordinations-, Detailterminplan — who owns which); CPM network
-  planning (Vorgangsknoten, EA/AA/EE/AE logic ties, FAZ/FEZ/SAZ/SEZ = ES/EF/
-  LS/LF, Gesamtfloat/Freifloat = TT/FT/FZ/GF formulas + worked 18-day
-  pipeline-trench example); flow-line Taktplanung (takt-time formulas, formwork
-  set-count, weekly floor cycle, Produktions-Zeit-Diagramm); resource levelling
-  (Mittelplanung, Belegschaftskurve, capacity-shortfall ladder); weather and
-  seasonality (winter surcharge/Winterbaukosten, frost protection and concrete
-  temperature rules per DIN EN 13670 practice, hot-weather concreting);
-  site-layout planning (BE: crane radius and coverage, storage-area demand
-  list, access/Baustraße rules, fencing, temporary facilities areas,
-  mass-centre/working-field/road triangle); engineering survey support for the
-  setting-out and as-built steps (§8A Ingenieurgeodäsie: coordinate/height
-  systems & Projektmaßstab, polar method, Helmert transformation, free
-  stationing, trigonometric height transfer, curve setting-out, accuracy
-  classes & DIN 18710/18202 tolerances, control-point protection, as-built
-  & deformation-monitoring basics, FreeCAD/IFC georeferencing); machinery selection (excavator
-  classes, tower-crane sizing heuristics, mobile-crane classes, f-factors incl
-  swell/Auflockerung, loading chain truck/bucket ratio, concrete conveying
-  pump-vs-skip); shoring per DIN 4124 (unsupported-cut limits, surcharge
-  setbacks, Verbau type matrix); site safety and OSH coordination (BaustellV,
-  SiGeKo duties, RAB 30/31/32/33, Gefährdungsbeurteilung, TOP principle,
-  first-aid ratios, side protection EN 13374, scaffold norms); quality
-  supervision Eigen-/Fremdüberwachung and hold points; delay and VOB/B §6
-  Behinderung claims logic (notice duties, schedule-linked narrative proof,
-  Vorhaltekosten, idle-crew worked example); reporting and as-built
-  documentation; programme checklists.
+description: >-
+  Use for work breakdowns, CPM/Takt planning, look-aheads, crews, logistics, temporary works, sequencing, surveys, site layout, and safety coordination.
 ---
 
 # Construction Scheduling & Site Organisation (Bauablauf & Baustelleneinrichtung)

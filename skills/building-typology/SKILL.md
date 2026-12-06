@@ -1,27 +1,7 @@
 ---
 name: building-typology
-description: >
-  Select and configure the right building form for a DACH site: Einfamilienhaus
-  (detached), Doppelhaushälfte/Doppelhaus, Reihenhaus/Zeile, Geschosswohnungsbau
-  (MFH — Zeile, offener Block, Blockrand, Punkt, Staffel, Hochhaus), Maisonette
-  and Atelier, Atrium-/Hofhaus, mixed-use Gewerbe+Wohnen stacking. Covers the
-  typological decision ladder (household, budget, plot geometry, B-Plan envelope
-  GRZ/GFZ/Geschossigkeit/Bauweise, density target), plan-depth and daylight logic
-  (usable depth ≈ 2× room height, limit 3×, single- vs dual-aspect, courtyard/
-  Lichthof rules), orientation strategies by type (row = one-sided garden aspect,
-  MFH = orientation mix, west-overheat discipline), compactness: α = A/V bands
-  per type and the GEG/EnEV H'T type ladder (0.40/0.50/0.45/0.65), DIN V 18599
-  typology-dependent gains (EFH 45 vs MFH 90 Wh/m²d; a_tb 0.25 vs 0.15), unit
-  mix & circulation theory (stair cores per units, second escape route by
-  Gebäudeklasse, Aufzug triggers, corridor economics, NTG 0.70–0.84, skip-stop
-  maisonettes), construction-system fit per type (Mauerwerk+WDVS, monolithisch,
-  Kalksandstein+Vormauer cross-wall, Holztafel, Stahlbeton-Skelett, Fertigteile,
-  CLT/Holzhybrid, Aufstockung) cross-referencing masonry-construction /
-  timber-steel-design / structural-systems, expansion & later-floor reserves,
-  privacy/daylight by typology, density spectrum (10→250+ WE/ha) with land-take
-  and sealing consequences, a worked decision tree, anti-pattern catalogue and
-  pre-handoff checklist. Market figures are T4/T5 — verify locally and by date;
-  legal numbers are MBO/LBO patterns — the Landesbauordnung and B-Plan govern.
+description: >-
+  Use for detached, row, or apartment building types, atrium houses, plan depth, density, compactness, daylight, circulation, and DACH layout choices.
 ---
 
 # Building Typology — Choosing & Configuring the Building Form (DACH)

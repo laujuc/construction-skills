@@ -1,20 +1,7 @@
 ---
 name: ifcopenshell-bim-authoring
-description: >
-  Native IFC authoring without a CAD host: build discipline models (ARC, TWP, HLS, ELT)
-  directly as IFC files with IfcOpenShell's Python API (`ifcopenshell.api.*`) — headless
-  in a script, or driven by an LLM agent through the `ifcmcp` MCP server. Covers install
-  and versions (IfcOpenShell 0.9.x), the IFC object model an author must get right
-  (units, representation contexts, spatial tree, placements, types, material layer sets,
-  Psets/Qtos, voids and fillings, distribution systems and ports), verified recipes for
-  walls/openings/windows/slabs/pipes, the federation discipline (one IFC per discipline,
-  shared coordinates, why not to merge), verification by geometry (volume/bbox via
-  `ifcopenshell.geom`), `ifcopenshell.validate`, `ifctester` and `ifcpatch`, viewer
-  choices for inspection, and the authoring gotchas that silently produce wrong files
-  (e.g. `create_2pt_wall` does not assign its representation). Use when the user wants
-  IFC files as the primary deliverable, wants to model without FreeCAD, mentions
-  IfcOpenShell, ifcopenshell.api, ifcmcp, Bonsai/BlenderBIM scripting, or per-discipline
-  IFC files; use `construction-freecad-bim` instead when the model lives in FreeCAD.
+description: >-
+  Use for IFC authoring with IfcOpenShell, ifcopenshell.api, ifcmcp, or Bonsai: geometry, properties, walls, openings, slabs, MEP, and federation.
 ---
 
 # IfcOpenShell BIM Authoring — Native IFC, Script- or MCP-Driven

@@ -1,21 +1,7 @@
 ---
 name: concrete-detailing
-description: >
-  Reinforcement detailing (Bewehrungsplanung/Bewehrungsführung) for cast-in-place and
-  precast reinforced concrete per DIN EN 1992-1-1 + Nationaler Anhang: bar scheduling
-  (Stabsatz), concrete cover by exposure class (X0/XC/XD/XS/XF/XA/XM, cmin/Δcdev/cnom),
-  anchorage l_b,netzlängen and the fbd/l_b numeric tables for B500 in C20/25–C50/60,
-  lap splices (l_0, α-factors, stagger classes), Lagermatten/mesh overlap lengths per
-  DIN 488-2, minimum reinforcement As,min = fct,eff·Ac,min/σs (biegezug + quertzug,
-  crack-width bar/space limits), bar spacing and congestion checks (bars per layer in
-  20–30 cm beams), shear and torsion stirrup detailing (ρw,min, s_max, closed links),
-  slab field/support band rules, footing and wall detailing, column link zones,
-  welded vs threaded splices, Weiße Wanne (WU) design with BKL/NKL/EGS classes,
-  w_k targets 0.15–0.4 mm, waterbar and construction-joint sealing detailing,
-  creep/shrinkage values, bar bending schedule format, modelling rebar in FreeCAD
-  (Arch.makeRebar — Direction defaults to zero, bounding-box tolerance must include
-  bar diameter) and IFC cover/marking export via the freecad-mcp connector
-  (neka-nat/freecad-mcp). DACH practice. Not a design tool — see Reality Check.
+description: >-
+  Use for EC2/DIN 1045 concrete detailing: bars, cover, anchorage, laps, joints, slabs, columns, walls, WU concrete, fibre concrete, and reinforcement.
 ---
 
 # Concrete Reinforcement Detailing (DIN EN 1992-1-1 + NA)

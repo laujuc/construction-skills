@@ -1,27 +1,7 @@
 ---
 name: fire-protection-building
-description: >
-  Preventive structural fire protection (baulicher Brandschutz) for buildings in DACH
-  practice. Building classes GK1-GK5 per MBO with heights, usage-unit areas, storey and
-  Kellergeschoss/Attikageschoss rules; Hochhaus >22 m; fire resistance classes F30-F180 /
-  T30-T180 / K-duct classes per DIN 4102 vs Euroclasses per DIN EN 13501-2 (R/E/I/W/M/S/C),
-  reaction-to-fire classes A1/A2/B-F with s/d smoke-drop additives (EN 13501-1), national
-  Baustoffklassen A1/A2/B1/B2 and MVV TB mapping; burning-behaviour tests (oven EN ISO 1182,
-  calorific value EN ISO 1716, small flame EN ISO 11925-2, SBI EN 13823, Brandschacht,
-  radiant panel for floors) with numeric pass criteria; escape and rescue (Rettungswege):
-  two escape routes, notwendiger Treppenraum rules (width, handrails, Vorraum, smoke
-  sections 30/15 m, 200 m2 opening rule, 0.50 m2 vent / 1 m2 smoke exhaust, 35 m travel,
-  rescue windows 0.9x1.2 m, 8 m appliance rule, safety lighting >13 m), corridors, lift
-  shafts; fire walls (Brandwaende): 40 m compartment length, farm 10 000 m3, 0.30 m
-  upstand / 0.50 m slab, corner 5 m, opening and cladding rules; setback (Abstandsflaechen)
-  0.4H/3 m and harte Bedachung distances 12/15/24/5 m; fire load concept (t2 fires,
-  DIN 18230 framing, MIndBauRL safety categories K1-K4, compartment sizing, smoke-and-heat
-  venting DIN 18232); Eurocode fire design (EN 1991-1-2 standard curve, EN 1992-1-2 tabular
-  concrete, EN 1993-1-2 steel critical temperature and cladding, EN 1995-1-2 timber
-  charring rates beta_n, EN 1996-1-2 masonry) with worked verification examples;
-  fire-stopping and anlagentechnischer Brandschutz basics (RWA, wall hydrants/Steigleitungen,
-  sprinkler classes, BMA, Loeschwasser per DIN EN 12845/W 405, emergency power).
-  Provides concept-stage checks and tabular verifications, NOT approval.
+description: >-
+  Use for MBO fire protection: building classes, resistance classes, escape routes, compartments, doors, smoke control, fire loads, evacuation, and Eurocode checks.
 ---
 
 # Fire Protection for Buildings (Baulicher Brandschutz) — DACH Practice Skill

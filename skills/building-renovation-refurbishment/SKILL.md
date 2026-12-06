@@ -1,40 +1,7 @@
 ---
 name: building-renovation-refurbishment
-description: >
-  Bausanierung/Modernisierung (component-level building renovation and refurbishment)
-  for DACH residential/small-commercial practice: Bestandsaufnahme and Sanierungskonzept
-  workflow (Bauzustandsstufen BZS 1–4, checklist-driven survey, HOAI Leistungsphasen
-  fee shares, DIN 276 Kostengruppen, "konventionell vs. behutsam" comparison method);
-  building-fabric repair by component — Naturstein restoration (weathering/salt/frost
-  damage catalog, Mohs test, consolidation), Beton/Stahlbeton Instandsetzung (DIN EN
-  1504 protection/repair principles 1–11 with RM/RC/SRM/SRC material classes,
-  reinforcement passivation), Metallbauteile (corrosion classes DIN EN ISO 12944,
-  contact-corrosion pairing table, Titanzink/Coil-Coating roofing), Bauteile im
-  Erdreich (DIN 18533 water-exposure classes, horizontal/vertical Mauerwerksentfeuchtung
-  methods with cost/lifespan comparison, DIN 4095 drainage), Fassade/Mauerwerk
-  (historic brick formats, U-value tables per wall build-up, WDVS/Innendämmung
-  trade-offs, Klinkerriemchen systems), Dächer (Aufsparren-/Zwischensparren-/
-  Untersparrendämmung, Kalt-/Warmdach, Gründach layer build-ups, Dachgeschossausbau),
-  Decken/Fußböden (balcony-head repair, DIN 18534 wet-room waterproofing, impact-sound
-  decoupling), Feuerungsanlagen/Schornsteine (lining/cross-section-adaptation methods),
-  Treppen (DIN 18065 geometry for retrofit stairs), Fenster/Türen/Tore (historic
-  profile repair vs. replace, RC burglary classes, GEG component U-max table Anlage 7),
-  Fugen (DIN 18540 sealants/bands), Putze/Beschichtungen (Sanierputz WTA, mortar groups
-  DIN EN 998-1); renovation-specific energetic retrofit (GEG § 46–56 Bestand duties,
-  Nachrüstpflichten, thermal-bridge surcharges, energy-standard ladder Altbau→Passivhaus);
-  ecological material selection and pollutant screening for existing buildings;
-  renewable-energy retrofit integration constraints; selective deconstruction/Rückbau
-  sequencing; bautechnischer Artenschutz (species-protection duties triggered by
-  renovation permits — bats, swifts, nesting season); renovation-specific contract/
-  liability points (BGB/VOB Mangel remedies, HOAI, Sicherheiten) plus an ÖNORMEN
-  supplement. Use for "renovate this house", "Altbausanierung", "modernize/refurbish
-  a building", "what to do with this old facade/roof/basement", "adapt an existing
-  building/BIM model for renovation" — load alongside `existing-structures-retrofit`
-  (structural condition assessment/Nachrechnung engineering), `timber-building-renovation`
-  (deep historical-timber diagnosis/repair), `building-physics-thermal-moisture` (GEG
-  calculation methodology), and `sustainable-construction` (LCA/circularity figures) —
-  this skill supplies the renovation-specific survey/repair/execution layer, not a
-  duplicate of those skills' numbers.
+description: >-
+  Use for existing-building renovation: surveys, masonry/concrete/roof repairs, joints, iSFP, GEG retrofit, deconstruction, ecology, and protected species.
 ---
 
 # Building Renovation & Refurbishment (Bausanierung) — DACH Practice Skill

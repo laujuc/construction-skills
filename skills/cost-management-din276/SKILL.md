@@ -1,28 +1,7 @@
 ---
 name: cost-management-din276
-description: >
-  Construction cost management for buildings in the DACH region per DIN 276:2018
-  (Kostengruppen 100–700 with subgroups 310–390 / 410–490, edition traps),
-  Kostenermittlungsstufen and terminology discipline (Kostenrahmen,
-  Kostenüberschlag, Kostenschätzung, Kostenberechnung, Kostenanschlag,
-  Kostenfeststellung — and the outdated Kostenvoranschlag), benchmark logic
-  (derive €/m² BGF / €/m³ BRI from local price levels and own Nachkalkulation —
-  never copy foreign rates), unit-price buildup per KLR Bau (Lohngruppen,
-  Mittellohn, Lohnzusatzkosten 80-100% (typical 85-95%), Gerät costs BGL-style, Stoffe, Gemeinkosten
-  Zuschläge, BGK/AGK, two calculation methods, p→p′ conversion, Deckungsbeitrag),
-  VOB/C ATV numbering (DIN 18299 general + 18300 earthworks … 18451 scaffolds,
-  Neben-/Besondere Leistungen, Aufmaß/Abrechnung), quantity takeoff from a
-  FreeCAD/BIM model (net volumes vs voids, rebar tonnage via properties,
-  no-double-count rules, deduction thresholds), measurement and invoice
-  discipline (Leistungsmeldung, prüfbare Schlussrechnung, §2 VOB/B quantity
-  cases), offer comparison (Bieterpreisspiegel, Leitpositionen 20/80 rule,
-  unusually-low-bid checks, Urkalkulation), contingency/Reserve and escalation
-  logic, HOAI honorar (LPH 1–9 phase weights, anrechenbare Kosten, Honorarzonen,
-  Zuschläge, post-2021 negotiability), life-cycle costs (operation share of
-  total, maintenance intervals per system, static/dynamic cost comparison),
-  worked examples (unit price, offer closing sheet, fee calc, model takeoff to
-  estimate), failure patterns (BGF vs NF misuse, KG mixups, missing Erschließung
-  and Nebenkosten) and checklists.
+description: >-
+  Use for DIN 276 cost planning, project-phase estimates, quantities, unit-price build-ups, VOB/C, HOAI fees, tender reports, changes, and risk allowances.
 ---
 
 # Cost Management per DIN 276 — Estimating, Pricing, Tendering (DACH)

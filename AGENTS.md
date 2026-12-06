@@ -33,6 +33,12 @@ one-line descriptions.
   worked examples) over prose description; no vendor/agent branding inside
   skill content (the library is agent-neutral — OpenCode, Claude Code, Codex,
   Cursor, etc. all load the same files).
+- **Agent Skills / Mistral Vibe compatibility**: keep `SKILL.md` in a folder
+  whose name exactly matches its frontmatter `name`, keep names lowercase with
+  hyphens, and keep descriptions between 1 and 1,024 characters. Describe both
+  the covered topic and the trigger phrases/tasks; do not make descriptions
+  longer than required for discovery. Project-level links are maintained in
+  `.agents/skills/` (open Agent Skills format) and `.vibe/skills/` (Mistral Vibe).
 - **Appendix S (Source Check).** A skill may end with "Appendix S: Source Check", sections
   `S.1`, `S.2`, …: values read again in the books under `sources/`, each with book and
   place. When such a line changes a figure, correct the body section too and let it name

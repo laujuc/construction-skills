@@ -1,31 +1,7 @@
 ---
 name: openings-windows-doors
-description: >
-  Openings, lintels and window/door construction for DACH residential and light
-  non-residential building: lintel types (precast concrete U-/Flachsturz, brick
-  arch and rolling-course lintels with arch action valid to spans ~3 m, steel
-  angle over veneer, bed-joint reinforced lintels per EN 845), bearing lengths,
-  edge distances and EN 1996-1-1 §6.2.3 partial-bearing (Teillast) checks with
-  spread factor beta; deflection and camber rules; header-to-wall and
-  jamb-to-ring-anchor connections; window build-up (frame materials with U_f
-  table, glazing Ug/g values, Uw combination formula per DIN EN ISO 10077 with
-  warm-edge spacer psi_g corrections and frame-fraction tables, mullion/Sprossen
-  correction, box windows), sill/head/jamb detailing under the multi-stage
-  sealing principle (Dichtungsstufen / three-joint rule: outer rain-ready and
-  vapour-open, middle insulated, inner airtight), mounting classes per EN 12207
-  (air) / 12208 (rain) / 12210 (wind), anchor fixing rules, reveal insulation,
-  windowsill falls and drip edges, rain flanges and cavity trays for Zweischale,
-  roller-shutter boxes (DIN 4108-2 Roka rules); doors (U_D tables, thresholds
-  and acoustic combination rules, fire doors cross-referenced, escape widths
-  cross-referenced); physical coordination — airtightness-layer continuity
-  through the frame, acoustic weak-spot logic (R_w of window vs wall), solar
-  gain g and shading factors F_s; schedule management (Fensterliste data model
-  and IFC IfcWindow/IfcDoor properties via FreeCAD Arch.makeWindow/Door plus
-  verified gotchas: hand-set Window Normal corrupts buildShapes, Base sketch
-  Placement has no effect — verify everything with Shape.BoundBox); wall
-  openings in timber and steel framing; worked examples (Uw build-up, lintel
-  arch action, partial bearing, acoustic combination); failure patterns and
-  checklists.
+description: >-
+  Use for lintels, windows, doors, Uw, mounting, sealing joints, glazing, hardware, airtightness, fire and smoke resistance, and facade interfaces.
 ---
 
 # Openings, Windows, Doors and Lintels (DACH Practice)

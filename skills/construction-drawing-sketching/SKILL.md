@@ -1,31 +1,7 @@
 ---
 name: construction-drawing-sketching
-description: >
-  Technical representation for construction design (DACH practice, German terms
-  in parentheses): freehand sketch workflow (tools, 6-step build-up, line/area
-  technique, tracing variants, execution levels); projection families with
-  working angles (orthographic Normalriss, cavalier/cabinet, isometric/dimetric/
-  trimetric, 1-/2-/3-point perspective incl. VP-distance rules 40-50 deg -> ~2.5x
-  crop width, 70 deg -> ~1.5x); ellipse and cylinder construction (1:1.7 iso
-  template ratio, major-axis-perpendicular-to-vanishing rule), cast-shadow
-  construction (6 steps, 10-15 deg shadow / 15-20 deg light lines), division
-  methods (Diagonalmethode, Strahlenmethode), Einschneideverfahren section-cut
-  method, human proportion anchors (head = 1/8 height); CAD & drawing
-  conventions - line type/width to meaning mapping (0.13-2 mm series, 1:2:4
-  ratio), section conventions and material hatch families (Beton, Mauerwerk,
-  Holz, Daemmstoff, Metall per DIN 919/EN ISO 128 scope), dimensioning
-  discipline (units per trade: Beton m / Holz cm / Stahl mm, level symbols
-  Rohbau solid vs Fertigmaß open triangle, +0,00 = finished ground floor),
-  scale series (ISO 5455) and plot sizes (A0-A4, margins, title block), layer
-  and text conventions, BIM/IFC/CDE pointers; plan-set types and purposes
-  (Vorplanung through Bestandsplan with their standard scales); reading and
-  producing sections and details (layer-stack thinking, Stiftregel continuity);
-  the sketch -> model -> screenshot communication loop with FreeCAD via
-  neka-nat/freecad-mcp (get_view with view_name Isometric/Front/Top/Right,
-  include_screenshot false for intermediate iterations); drawing QA checklist,
-  common mistakes, and a DE<->EN term bank. Design guidance, not a normative
-  substitute - all standard numbers carry VERIFY tags where the compiled
-  reference material did not state them verbatim.
+description: >-
+  Use for construction drawings: plans, sections, elevations, projections, hatching, line weights, dimensions, details, annotations, and drawing review.
 ---
 
 # Construction Drawing & Sketching (Bauzeichnung / Skizzieren)

@@ -1,25 +1,7 @@
 ---
 name: building-physics-thermal-moisture
-description: >
-  Steady-state and hygrothermal verification of opaque building elements and
-  windows for DACH/European practice: heat protection (Wärmeschutz) with
-  R/U/λ/ψ calculations per DIN EN ISO 6946, surface resistances, design thermal
-  conductivity values, inhomogeneous build-ups, air layers, inverted-roof and
-  fastener corrections, thermal-bridge linear transmittance (Ψ) auditing with
-  fRsi temperature-factor and mould criteria (DIN 4108-2), GEG new-build and
-  existing-building U-value checks for walls, roofs, floors, windows (Uw/ Ug/
-  Uf/ψg, g-value) and doors; moisture protection (Feuchteschutz) with
-  psychrometrics, dew-point and condensation-plane location, sd-value vapour
-  design, Glaser method (DIN 4108-3) with condensation limits and drying
-  reserves, capillary water uptake, wind-driven rain exposure groups,
-  terrarium-effect (Terrarien-Effekt) trapping warnings; airtightness
-  (Luftdichtheit) n50 targets and
-  blower-door practice (EN ISO 9972, DIN 4108-7), summer heat protection
-  (sommerlicher Wärmeschutz) via solar-gain index S with Sonneneintragskennwerte
-  S1–S6 and F_C shading factors or dynamic simulation limits, roof-specific
-  vapour physics (warm/inverted/ventilated, ZVDH underlay classes), ground
-  transmission (DIN EN ISO 13370 simplified), plus worked numeric verification
-  examples the agent can replicate line by line.
+description: >-
+  Use for U-values, thermal bridges, condensation, Glaser checks, airtightness, summer overheating, mould risk, vapour control, and envelope build-ups.
 ---
 
 # Building Physics: Heat & Moisture Protection (Bauphysik: Wärme- und Feuchteschutz)

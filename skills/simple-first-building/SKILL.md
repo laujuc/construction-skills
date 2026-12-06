@@ -1,17 +1,7 @@
 ---
 name: simple-first-building
-description: >
-  GOVERNING skill of the library: the simple-first principle and its German civil-law
-  machinery. Default every building decision to the simplest proven solution at the
-  agreed standard tier; escalate complexity only on explicit client request. Owns the
-  § 633 BGB three-step defect test, the implied promise of "allgemein anerkannte Regeln
-  der Technik" (aarRdT), the DIN presumption and its rebuttal, lawful downward
-  deviation ("Beschaffenheitsvereinbarung nach unten", Beweislast, insurance exclusion,
-  Gleichwertigkeit/Unverhältnismäßigkeit), liability through the Kauf-/Miet-kette,
-  Gebäudetyp E (BGB-Eckpunkte Nov 2025, what is/isn't relaxed, the public-vs-private
-  trap), and the Bavaria/Hamburg/Schleswig-Holstein pilot standards with their numbers.
-  Provides the complexity ladder every other skill defaults to and the contract
-  checklist that makes "einfach bauen" legally survivable.
+description: >-
+  Use for every building design decision to apply the simplest proven solution, agreed standard tiers, German defect law, downward-deviation evidence, and liability limits.
 ---
 
 # Simple-First Building — Governing Principle & Civil-Law Machinery

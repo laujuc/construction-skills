@@ -1,25 +1,7 @@
 ---
 name: geotechnics-foundations
-description: >
-  Soil mechanics and foundation design for buildings in the DACH region per
-  DIN 1054 / EN 1997-1 (+NA) and DIN 4017: ground investigation per DIN 4020
-  (Geotechnische Kategorien GK1–3, Erkundungstiefen, Baugrundbericht,
-  Versuchsliste after EN ISO 17892 / DIN 1812x), soil classification per
-  DIN 18196 (Gruppen G/S/U/T/Z, Cu/Cc, wL, Konsistenz IC, Lagerungsdichte Dr,
-  kf classes), groundwater and frost susceptibility (F1–F3), bearing capacity
-  (tabellarischer Sohlwiderstand DIN 1054, Grundbruch DIN 4017 with g/q/c
-  terms, shape and inclination factors, DIN 1054 checks with γG/γB/γR,n/γR,b,
-  GS-1/GS-2 combinations), settlement per DIN 4019 (Es/Steifemodul, Kany
-  influence values, layered summation), pile foundations per EA-Pfähle (qc
-  methods, load-test γR tables, spacing, negative skin friction), earth
-  pressure per DIN 4085 (active / increased-active / at-rest / compaction,
-  Ka/Kp, GLS deep-slip, grouted anchors), excavation & shoring per DIN 4124
-  with Verbau type/depth table and DIN 4123 underpinning, groundwater control
-  (Wasserhaltung), basement uplift (UPL/HYD), ground improvement and
-  compaction (ZTV E-StB), black-tub vs white-tub waterproofing (WU-Richtlinie
-  Beanspruchungsklassen, EGS [a]/[b]/[c], waterstops), typical damages,
-  worked examples (isolated footing, cellar wall, retaining wall, uplift),
-  FreeCAD/IFC mapping, checklist.
+description: >-
+  Use for soils, investigation, bearing capacity, settlement, shallow and deep foundations, piles, earth pressure, shoring, groundwater, and DIN 1054/4017/4020.
 ---
 
 # Geotechnics & Foundation Design for Buildings (DIN 1054 / EN 1997-1, DIN 4017)

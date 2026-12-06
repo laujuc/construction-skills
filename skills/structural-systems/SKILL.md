@@ -1,25 +1,7 @@
 ---
 name: structural-systems
-description: >
-  Choose and pre-design the structural concept of a building (DACH / Eurocode practice, German
-  terms in parentheses): vertical and horizontal load paths roof-to-soil, system families with
-  load-path chains (load-bearing masonry + slab, confined masonry as Eurocode-8-relevant practice,
-  RC frame with flat/ribbed slab, composite deck, timber platform/ballon and solid-timber, steel
-  frame/brace/portal, precast panel houses), the structural-cell and span-first logic, span/depth
-  pre-design ladders (beam 1:10, slab 1:30, shell 1:500, flat slab ≤7 m, ribbed/hollow-core,
-  timber joist, truss, EC2-type l/d and beta values), grid coordination with architecture
-  (12.5 cm module, wet stacks, stair/lift cores as bracing, 2-dwelling/3-office/7.5 m parking
-  grids), stability systems (diaphragms, shear walls, cores, braced bays, rigid vs pinned nodes,
-  ring beam/ring anchor 70 kN, bracing triggers), design loads retagged to EN 1990/1991 (unit
-  weights, imposed categories A-E/T/Z, partition surcharge, snow/wind zone pointers), a storey-by-storey
-  load take-down template with a worked 5-storey residential chain, foundation interface (loads to
-  ground, presumptive DIN 1054 resistances, kern rule, link to geotechnics-foundations), robustness
-  and continuity (notional tie forces per EN 1991-1-7, key elements, alternate load path), seismic
-  configuration pointers (EC8, behaviour factors, soft storey, masonry no-calculation conditions),
-  material choice matrix (cost, speed, span, physics, carbon cross-reference), case patterns
-  (2-storey MFH masonry+slab, 5-storey RC, hall steel, 4-storey timber), anti-pattern catalogue,
-  BIM defaults, and handoffs to structural-analysis, concrete-detailing, masonry-construction,
-  timber-steel-design, geotechnics-foundations, seismic-design.
+description: >-
+  Use to choose structural grids, spans, load paths, framed or wall systems, bracing, foundations, stability, materials, redundancy, and construction sequence.
 ---
 
 # Structural Systems — Choosing the Load-Bearing Concept (Tragsystem, Tragwerk)

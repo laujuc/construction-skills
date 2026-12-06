@@ -1,32 +1,7 @@
 ---
 name: timber-steel-design
-description: >
-  Structural design of timber (Nadel- und Laubholz) and steel building systems to
-  Eurocode 5 and Eurocode 3 for DACH practice: timber products and strength classes
-  C14-C40 / D30-D70 / GL24h-GL36h plus CLT, LVL, duo/trio beams with fm,k / ft,0,k /
-  fc,0,k / fv,k / E0,05 tables, kmod by load duration + service (use) class, kdef,
-  gamma_M = 1.3 members / 1.1 simplified fastener check / reduced gamma_M,fi in
-  fire; member design (bending incl. lateral-torsional buckling k_crit chain, axial
-  buckling kc chain, shear cracked-section b_ef, bearing perpendicular to grain
-  kc,90, biaxial bending km = 0.7/1.0, deflection + vibration serviceability,
-  notched ends kv and transverse tension reinforcement); joints (nails with
-  penetration t >= 9d, screws with f_ax,k and glued-in rods fg,k = 4.0 N/mm2,
-  dowels/bolts via the yield model with spacing rules a1 = (3+2|cos a|)d etc., ring
-  and shear connectors, DIN 436/440 plates, effective number n_ef); DIN 68800 use
-  classes GK0-GK5 and constructional wood protection; steel: profile families
-  (IPE, HEA/HEB/HEM, channels, hollow sections) with an A/I/W excerpt table,
-  cross-section classes 1-4 + EN 1993-1-5 effective widths, tension, Mpl,Rd bending
-  with MV/MN interaction, shear Av, web bearing, bolted connections (grades
-  4.6-10.9, preloaded HRSG, Fv,Rd/Fb,Rd, spacing limits, T-stub, block shear),
-  welded connections via fw with beta_w, buckling curves a-d with the chi chain,
-  lateral-torsional buckling Mcr -> chi_LT,mod, imperfection and bracing loads;
-  combined checks in sigma/fd <= 1 format; corrosion protection classes +
-  galvanizing; fire (timber charring rate beta_n + notional layer 7 mm; steel
-  critical temperature and protection menu); framing systems in practice (stud and
-  panel, solid timber/CLT multi-storey, glulam portals and trusses, steel portals,
-  trusses and composite beams) with span/depth rules, plus FreeCAD/IFC modelling
-  defaults. Use when selecting, sizing, checking or modelling timber or steel
-  load-bearing structures for buildings.
+description: >-
+  Use for EC5/EC3 timber and steel design: CLT, glulam, joists, columns, profiles, buckling, torsion, connections, corrosion, fire, and National Annex checks.
 ---
 
 # Timber & Steel Design for Buildings (EN 1995 / EN 1993, DACH practice)

@@ -1,16 +1,7 @@
 ---
 name: construction-skills-router
-description: >
-  Router / index for the 33 discipline skills in this DACH construction-design
-  library (skills/*). Consult this FIRST for any building-design, structural,
-  building-physics, cost, scheduling, legal/permit, BIM, FreeCAD- or IfcOpenShell-modeling
-  task in this repo — before opening any single discipline skill — so the
-  right skill(s) get loaded instead of guessed at. Especially important for
-  broad or ambiguous asks that span multiple disciplines ("design a house",
-  "check this wall", "what U-value do I need", "size the foundation", "model
-  this in FreeCAD", "what does this cost") where picking only one skill would
-  miss the governing or adjacent ones. Always load simple-first-building's
-  complexity ladder alongside whatever specialist skill this router points to.
+description: >-
+  Use first for DACH construction tasks. Routes planning, law, structures, physics, materials, services, costs, scheduling, BIM, IFC, FreeCAD, and renovation work.
 ---
 
 # Construction Skills Router

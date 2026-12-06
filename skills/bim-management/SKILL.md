@@ -1,43 +1,7 @@
 ---
 name: bim-management
-description: >
-  BIM-Abwicklung und Informationsmanagement (DACH) nach DIN EN ISO 19650 und VDI 2552:
-  Anforderungskette OIR/PIR/AIR → EIR(AIA) → BAP (Angebots-/Projekt-BAP, MIDP/TIDP,
-  Data Drops) plus FM-seitige LIA; CDE-Workflow mit Statusmodell (WIP → Shared →
-  Published → Archived), Freigaben, Versionierung/Revision, GUID-Disziplin,
-  Langzeitarchivierung; Dateinamen-/Plancodierung als Facetten-Struktur; LOIN
-  (EN 17412) und LoD/LOD-Tabellen (BIMForum 100–500, HOAI-MDG-Mapping, VDI 2552-4
-  inkl. LOD 600, Element-/Attributmatrizen); Anwendungsfall-Katalog je
-  Lebenszyklusphase mit Auswahlregeln (modellgestützt/modellbasiert,
-  Mindestinformationsprinzip); Rollen nach VDI 2552-7 (BIM-Management, Gesamt-/
-  Fachkoordination, Modellautor, Nutzende, BIM in Bauleitung und Betrieb);
-  föderierte Modelle und Koordinationszyklen; Modellprüfung (MVD-/Attribut-/
-  Regel-/ACCC-Checks, Quality Gates) und BCF-Issue-/Mängelmanagement;
-  Clash-Detection-Workflow mit Kollisionsmatrix und Servicezonen; IFC-/MVD-/
-  Pset-Anforderungen je Disziplin inkl. Versionspindung IFC2x3/IFC4,
-  Klassifikation (ISO 12006, DIN SPEC 91400, CAFM-Connect) und Nachbarformaten
-  (BCF, COBie, gbXML, GAEB); IFC-Schema-Nachschlagewerk — die vier
-  Informationsschichten des Schemas, Occurrence/Type und GUID, Klassenkarte
-  Bauteil→Entity mit PredefinedType für den DACH-Hochbau, die Common Psets je
-  Bauteilklasse mit ihren Merkmalen, Qto-Mengengrößen und die
-  Gross/Net-Fallen gegenüber VOB/C und DIN 277, Versionsbrüche IFC2x3/IFC4/IFC4.3
-  (IfcBuildingElement→IfcBuiltElement, StandardCase-Deprecation) sowie die
-  kanonischen, maschinenlesbaren Schemaquellen samt Abrufrezept (Release-PSD-Anhang,
-  EXPRESS-Schema, bSDD für deutsche Benennungen); Vergabe und Vertrag (AIA als Vertragsbestandteil,
-  Eignungs-/Zuschlagskriterien, Angebots-BAP-Wertung, HOAI Besondere Leistung,
-  BIM-BVB-Muster, Datenrechte/UrhG, Haftung, reliance level, Herstellerdaten);
-  digitale Objektübergabe (PIM→AIM, As-Built-QA, Betriebsmodell-Reduktion,
-  AKS/KKS-IDs, Raumbuch/Anlagenliste, drei CAFM-Integrationsszenarien,
-  Fortschreibungs-Loop, Scan-to-X, Wirtschaftlichkeit); Digitaler Zwilling
-  (Abgrenzung zum statischen AIM, Reifegrade Digital Model/Shadow/Twin und
-  Descriptive/Informative/Predictive/Comprehensive/Autonomous, IoT-/
-  Echtzeitschicht über der CDE, Vertragsanforderungen je Sensor); 4D/5D-
-  Datenvoraussetzungen mit Querreferenzen zu construction-scheduling-site und
-  cost-management-din276; Pilotprojekt-Regeln; Checklisten (EIR-Review,
-  BAP-Audit, CDE-Setup, Data-Drop-Abnahme, Handover-Abnahme) und Glossar.
-  Modellierungs-Mechanik liegt NICHT hier, sondern im FreeCAD-Authoring-Skill —
-  dieses Skill regelt Prozess und Daten. Use when planning, tendering,
-  contracting, coordinating, checking or handing over BIM deliverables.
+description: >-
+  Use for DACH BIM management: ISO 19650, OIR/PIR/AIR/EIR, CDE workflows, LOIN/LOD, coordination, BCF, COBie, IFC requirements, and FM handover.
 ---
 
 # BIM-Management & Informationsmanagement (DACH)
