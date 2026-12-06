@@ -1,32 +1,7 @@
 ---
 name: existing-structures-retrofit
-description: >
-  Bauen im Bestand (working with existing structures) for DACH practice: condition
-  assessment workflow (Dokumentation, Bestandsaufnahme, Voruntersuchung,
-  Bauwerksprüfung with DIN 1076 cycles — Hauptprüfung 6 a / einfache Prüfung 3 a /
-  Beobachtung, S/D/V Zustandsnote 0–4, RÜV and VDI 6200 CC/RC inspection cadence);
-  material testing (reinforcement induction scan, half-cell potential, phenolphthalein
-  carbonation, chloride profiles, Rebound ≥9 readings, cores per DIN EN 12504/13791
-  with 5%-fractile statistics), historical concrete/rebar strength lookup tables
-  (W200/Bn/B/TGL/C classes, Betonstahl I–IV fyk, smooth-bar bond caveats); code path
-  (Bestandsschutz grandfathering, Anpassungsverlangen, Nachrechnung DIN 1045-2→EC2
-  with reduced γM concrete 1.20–1.50 / steel 1.05–1.10 under qualified-inventory
-  conditions, γF permanent −0.25/+1.15); load assumptions for old stock (Mp/m²
-  conversions, historical use loads, snow); utilization re-check worked examples
-  (1975 slab three-stage, slender column 2nd-order); strengthening with numbers
-  (Aufbeton ≥40 mm + joint-shear check with roughness coefficients and dowels,
-  Bewehrungsergänzung, Spritzbeton jackets with confinement gains, CFRP bonded/
-  slotted λM factors, steel plates, prestress, added bracing walls, foundation
-  underpinning DIN 4123); defect catalog (carbonation dk=α√t, chloride pitting,
-  static vs active cracks, settlement signatures, frost, ASR, sulphate, rising
-  damp); moisture/mould remediation ladder incl. fRsi≥0.7; energy retrofit
-  (GEG component U-limits for owners, WDVS + fire constraints, roof/top-floor/
-  cellar-ceiling plays, window replacement logic, heat-pump flow-temperature
-  strategy 40–50 °C); LCC economics (operation 60–75% of lifecycle GHG, CRREM,
-  VDI 2067); assess→target→verify→strengthen→monitor sequence with decision tree,
-  failure patterns, verification checklist, and FreeCAD/IFC scan-to-BIM modelling
-  of existing fabric. Practice values flagged [VERIFY] where source tables were
-  lossy; not a statutory substitute for a Tragwerksplaner/Prüfingenieur.
+description: >-
+  Use for existing-structure assessment and retrofit: residual capacity, Nachrechnung, DIN 1076, damage, strengthening, monitoring, conservation, and component reuse.
 ---
 
 # Existing Structures & Retrofit (Bauen im Bestand) — DACH Practice Skill

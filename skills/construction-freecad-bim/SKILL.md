@@ -1,18 +1,7 @@
 ---
 name: construction-freecad-bim
-description: >
-  Core modeling skill of the construction-design library: real, structurally verified BIM
-  models in FreeCAD 1.x through a live GUI driven by the neka-nat/freecad-mcp bridge —
-  Site/Building/Storey hierarchy, live parametric openings via Subtractions (never frozen
-  booleans), classified makeStructure members, makeRebar cages, code-gated stairs, MEP
-  risers/shafts, CalculiX FEM verification via run_fem_analysis, IFC import (NativeIFC,
-  locked/unlocked modes) and export proven by parsing, renovation/retrofit modeling
-  (Bestand baseline, Sanierungsstatus phase tagging, delta-volume tracking, degraded-
-  material FEM overrides). Verify-by-measurement after every
-  placement; honesty protocol: no member is
-  adequate without solver output. Design values defer to sibling skills
-  (concrete-detailing, structural-analysis, geotechnics-foundations, ...); this file owns
-  modeling mechanics and MCP bridge behaviour.
+description: >-
+  Use for FreeCAD 1.x BIM: MCP workflows, spaces, walls, openings, rebar, stairs, MEP, CalculiX FEM, IFC, renovation states, and model checks.
 ---
 
 # FreeCAD BIM Modeling & Structural Verification — Core Skill

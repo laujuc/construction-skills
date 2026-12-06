@@ -25,6 +25,7 @@ Pick one — all agent-neutral:
   npx skills experimental_sync -y                          # links skills/* into agent dirs
   ```
 - **Claude Code marketplace**: `/plugin marketplace add felixkarevo/construction-skills`, then install the `construction-skills` plugin.
+- **Mistral Vibe**: open a trusted checkout of this repository. Project skills are discoverable through `.vibe/skills/` and `.agents/skills/`; invoke a skill with `/skill-name` or let Vibe activate it from the skill description. For a user-wide installation, symlink or copy `skills/*/SKILL.md`'s parent directories into `~/.vibe/skills/` or `~/.agents/skills/`.
 - **Plain git**: clone or submodule the repo and point your agent at `skills/` (each skill is one self-contained `SKILL.md` folder). No build step, no dependencies.
 
 ### Use

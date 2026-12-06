@@ -1,34 +1,7 @@
 ---
 name: building-regulations-permits
-description: >
-  Baurecht & Genehmigung workflow for residential construction in Germany
-  (framework portable to DACH with per-country VERIFY): public building law
-  two-tier model — Bauleitplanung (Flächennutzungsplan → Bebauungsplan) and the
-  BauGB admissibility norms (§30 plan-conforming, §31 Ausnahmen/Befreiungen,
-  §34 intra ursem / §35 extra ursem concepts; VERIFY current wording per Land);
-  B-Plan reading checklist (Art der Nutzung, GRZ/GFZ/OWZ, Bauweise, Zahl der
-  Vollgeschosse, Wand-/Firsthöhe, überbaubare Flächen, Sondergebiete, textliche
-  Festsetzungen); Bauvorlagen & procedure types (Baugenehmigungs-, vereinfachtes,
-  Anzeigeverfahren, Genehmigungsfreistellung — conceptual, VERIFY by Bundesland);
-  Bauvorlageberechtigung and the signature chain (Entwurfsverfasser, Tragwerksplaner,
-  Brandschutznachweisberechtigte, Prüfstatik — Bundesland differences); the
-  technical-requirement web (MBO → LBO → Technische Baubestimmungen / Bauregelliste
-  A/B/C; DIN/EN/Eurocode+NA becoming "allgemein anerkannte Regeln der Technik";
-  GEG energy duties incl. Energieausweis/EWS checks, Landesenergiegesetze,
-  DIN 4109 / 18040 / TA Lärm status); Nachweispaket structure (which plans and
-  calculations accompany which submission); private building law quick map (BGB
-  Werkvertrag, VOB/B if wholly contracted, Abnahme effects, §634a Verjährung 5 y,
-  Abschlagszahlungen, Sicherheiten/Einbehalt); HOAI Leistungsphasen 1–9 as service
-  framework with fee logic (anrechenbare Kosten, Honorarzonen, verhandelbar since
-  ECJ 2019 — VERIFY); insurance/liability role map; tendering (VOB/A vs BGB/VgV
-  Vergabe, application types, BIM contract per VDI 2552 AIA/BAP, ISO 19650);
-  Abweichungen/Ausnahmen/Befreiungen; neighbor law (Abstandsflächen formula
-  family a = 0.4·H / min 3 m MBO pattern, roof add-on, privileged projections,
-  Grenzbebauung, Baulasten — VERIFY per Bundesland); typical agent failure
-  patterns (quoting superseded EnEV values as law, treating DIN as binding
-  without Bauregelliste/introduction status, mixing Bundesländer) and a
-  "how to answer regulatory questions" playbook with checklists. Produces
-  planning envelopes and submission-readiness checklists, NOT approvals.
+description: >-
+  Use for DACH building law, Bauleitplanung, B-Plan, LBO/GEG, permits, Bauvorlagen, HOAI stages, VOB/BGB, liability, and authority submissions.
 ---
 
 # Building Regulations & Permits — Germany (DACH-Portable Framework)

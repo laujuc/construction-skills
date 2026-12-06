@@ -1,26 +1,7 @@
 ---
 name: building-planning-spatial
-description: >
-  Turn a plot into a dimensionally defensible house plan in the German regulatory
-  context (DACH): B-Plan / §34 BauGB read (Maß der Nutzung: GRZ, GFZ, OWZ,
-  Bauweise, Zahl der Vollgeschosse, Wandhöhe; Baufenster; setbacks via
-  Abstandsflächen der LBO — B-Plan-dependent figures marked VERIFY), envelope test
-  (coverage vs. plot-ratio vs. setback bindingness), brief fitting at generic
-  international room minimums (retagged, not German law) plus family-house /
-  single / duplex / multifamily sizing heuristics, Neufert anthropometric body-
-  dimension and movement-envelope tables backing furniture/circulation
-  clearances, orientation and sun geometry
-  (solar altitude h = 90 − φ ± 23.5°, shading formulas, winter/summer contrast,
-  DACH latitude table Berlin/München/Hamburg/Frankfurt), circulation % and NTG
-  targets, wet-zone stacking and structural-grid coordination (span rules tagged to
-  conception digest), staircase-first and courtyard/light-well placement,
-  privacy/noise adjacencies (sleeping-side quiet, cross-ref building-acoustics),
-  room-to-room quality checks, one worked example on a generic 600 m² B-Plan site
-  (GRZ 0.4 shown as explicit placeholder), compute-don't-eyeball plan verification
-  checklist, FreeCAD/BIM handoff (site object, storeys via Arch.makeFloor —
-  Elevation-vs-Placement.Base.z gotcha, IFC Site>Building>Storey hierarchy), and
-  sibling routing (building-typology, structural-systems, stairs, accessibility,
-  building-regulations-permits).
+description: >-
+  Use for B-Plan limits, GRZ/GFZ, building envelopes, room sizing, daylight, orientation, stair layouts, clearances, balconies, and outdoor spaces.
 ---
 
 # Site and Spatial Planning for Houses (German / DACH Context)

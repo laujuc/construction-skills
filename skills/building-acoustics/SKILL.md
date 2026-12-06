@@ -1,22 +1,7 @@
 ---
 name: building-acoustics
-description: >
-  Sound protection design for DACH/European construction: Schallschutz per DIN 4109
-  (airborne R'w, D_nT,w; impact L'n,w, L'nT,w), C/Ctr spectrum adaptation, level
-  arithmetic (10/20·lg rules, energy summing), point/line distance laws, mass law
-  (30,9·lg m'-22,2 family), double-leaf walls (28+18·lg reduced-mass rule), resonance
-  frequency f0 design and spring quality s', front shells (Vorsatzschalen) with
-  delta-R_w(f0), floating screeds (164-35·lg m' bare slab, delta-L_w = f(m',s')),
-  flanking paths and junction attenuation K_ij (DIN 4109-32), party-wall and floor
-  design catalogues (masonry, drywall, timber beam/board decks, light roofs),
-  requirements tables DIN 4109-1/-5, VDI 4100 comfort grading (SSt I-II-III),
-  DEGA 103 certificate classes, room acoustics per DIN 18041 (T_soll formulas,
-  Sabine A = 0,163·V/T, absorption catalogues, echo/transit-time criteria),
-  outdoor noise immission (TA Lärm, 16. BImSchV, DIN 18005, L_DEN indices),
-  facade/window insulation mixtures (R'w,ges), equipment/plant noise (TGA, lifts,
-  heat pumps), and full worked verification examples reproducing the DIN 4109-33
-  flanking computation. Use when rating walls/floors/windows, checking a build-up
-  against a required value, sizing absorbers, or drafting acoustic notes.
+description: >-
+  Use for airborne and impact sound, DIN 4109, flanking transmission, room acoustics, vibration, noise immission, and acoustic build-ups.
 ---
 
 # Building Acoustics (Schallschutz + Raumakustik)

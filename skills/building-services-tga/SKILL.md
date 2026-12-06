@@ -1,45 +1,7 @@
 ---
 name: building-services-tga
-description: >
-  Technische Gebäudeausrüstung (TGA / building services) for residential and
-  office buildings in German (DACH) practice, sized from DIN/DVGW/VDE rules.
-  Heat demand heuristics (DIN EN 12831 climate factors, W/m³ and W/m² specific
-  loads, 3-Liter/Haus benchmarks) → emitters (underfloor design: ≤100 W/m²,
-  loops ≤100 m / 15–20 m², spiral layout, screed ≥45 mm, edge fields, manifolds,
-  DIN EN 1264/DIN 18560; radiators: EN 442 exponent, DIN 4703 sizes, low-temp
-  enlargement factors ×1.5/×2/×2.5) → heat generation (heat pump sizing with
-  COP/SPF anchors, monovalent vs bivalent-alternative/parallel changeover
-  −5…−7 °C, changeover-day table, borehole VDI 4640 W/m extraction, collector
-  W/m² and field = 1.5–2.5× living area, groundwater m³/h per 10 kW; GEG/GModG
-  new-build heating duties incl. solar-DHW and direct-electric gates; condensing
-  boiler rules, MFeuVO boiler room sizes/ventilation, AMEV oil storage, TRGI
-  gas, DIN 18160 chimneys); DHW (DVGW W551 legionella temperatures: growth
-  30–45 °C, stop ≥50, kill minutes 60–65 / seconds ≥70; storage/outlet ≥60,
-  never <50; 3-litre dead-leg rule, >400 l Großanlage logic, circulation ≤5 K,
-  DIN 4708 sizing, solar fraction); ventilation (natural + DIN 1946-6 dwelling
-  rates, windowless room flows, decentral WRG units 30–160 m³/h and central
-  ZAB ≥80–90% heat recovery, air rates/CO2 setpoints 1000 ppm & ΔCO2
-  550/800/1350, duct A=V̇/v, velocities 4–12 m/s, SFP classes, EN 1366-2 fire
-  dampers, DIN 18017/18017 shafts); drainage (DIN 1986-100/EN 12056: slopes
-  0.5%/1.0%, Q_ww=K√ΣDU, stack capacities, venting, traps, cleanouts, SML/PP/
-  PE materials, Trennsystem, backflow level + Hebeanlage, rain r(5,5) C-values,
-  Überflutungsnachweis); water supply (EN 806/DIN 1988 materials, pressures,
-  filter, booster, air gap); electrical (DIN VDE 0100 TN-C-S grid forms, RCD
-  30 mA, DIN 18015-2 dwelling circuits by area 3–7, DIN 18015-3 installation
-  zones, bathroom zones/IP, load planning values, HAK/meters, PV kWh/kWp yields
-  + storage, EV charging VDE 0100-722, lighting EN 12464-1 lux/UGR/Ra,
-  lightning EN 62305 + SPD, emergency power E30); smoke extraction (RWA) and
-  fire interfaces; lifts EN 81 (car sizes, pit/headroom, machine room);
-  riser/shaft planning with sizing heuristics and riser stacking rules;
-  spatial coordination with structure (chase rules DIN 1053 practice, no ducts
-  through beams, ceiling void depths 30/40–60 cm, sleeves, fire stopping of
-  penetrations, DIN 4102-4 shaft seals, pipe insulation GEG Anhang 8 driving
-  the space budget); plant noise interfaces (DIN 4109/VDI 4100, 220 kg/m²,
-  TA Lärm for heat pumps); maintenance access; GEG energy-certificate data
-  model; FreeCAD modelling of shafts/risers/sleeves with boolean clash checks
-  and IFC system export; one full single-family worked example (heat load →
-  HP → underfloor → DHW → ventilation → drainage → PV → DIN 18015 circuits);
-  clash checklist, failure patterns, verification checklist.
+description: >-
+  Use for heating, cooling, ventilation, domestic hot water, legionella, heat pumps, ducts, pipes, hydraulics, controls, sizing, and DACH TGA coordination.
 ---
 
 # Building Services Engineering (Technische Gebäudeausrüstung, TGA) — DACH Practice Skill

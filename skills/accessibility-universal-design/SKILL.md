@@ -1,23 +1,7 @@
 ---
 name: accessibility-universal-design
-description: >
-  Barrierfreies Bauen / design-for-all for DACH practice: anthropometric bases
-  (wheelchair geometry, Bewegungsflächen 120x120/150x150 cm, clear floor 90x140,
-  reach ranges), doors (lichte Breite 90 cm, thresholds ≤2 cm bevelled, handle
-  heights 85-105 cm, closer forces), ramps (6% preferred / 1:12 max with VERIFY,
-  landings, continuous handrails, edge protection), zero-step entries with drainage
-  logic, corridors and turning geometry, stairs (two-sided handrails with extensions,
-  vis-à-vis risers, 5-6.5 cm contrast nosing), sanitary (DIN 18040-2 style WC
-  compartments, Haltegriffe geometry, Notruf seated+lying, curbless showers),
-  lifts (EN 81-1 car sizes, EN 81-70 door widths, platform lifts EN 81-41, stair
-  lifts), tactile guidance systems, signage/contrast (LRV ≥30 logic)/lighting for
-  aging eyes, adaptable housing (altersgerecht, generationengerecht, rollstuhlgerecht),
-  a floor-plan audit workflow with FreeCAD dimension queries, common-failure list
-  and sign-off checklist. All German normative values are practice/reference values
-  to VERIFY against current DIN 18040-1 (öffentlich zugängliche Bereiche) and
-  DIN 18040-2 (Wohnungen); legal driver is the Landesbauordnungen' barrierfree
-  clauses plus equality laws, per-Bundesland. Design guidance, never a compliance
-  certificate.
+description: >-
+  Use for DIN 18040 accessibility audits, barrier-free routes, entrances, doors, rooms, wheelchair geometry, parking, and wayfinding.
 ---
 
 # Accessibility & Universal Design (Barrierefreiheit) — DACH Practice Skill

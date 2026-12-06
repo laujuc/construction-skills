@@ -1,30 +1,7 @@
 ---
 name: timber-building-renovation
-description: >
-  Historical timber construction diagnosis and repair for Bauen im Bestand:
-  identifying and dating traditional Zimmermannsverbindungen (Verblattung,
-  Verzapfung, Versatz, Verkämmung, Aufklauung and their named variants),
-  regional Fachwerk/Blockbau/Umgebindebau typologies with dating tables,
-  historic roof (Sparrendach/Pfettendach) and floor construction systems;
-  damage diagnosis (Schadensanalyse) for wood-destroying fungi (Echter
-  Hausschwamm, Nassfäulepilze, Hausporling, Blättlinge) and insects
-  (Hausbock, Nagekäfer) with moisture/temperature thresholds and exit-hole
-  identification, mechanical and chemical/corrosion damage, non-destructive
-  and semi-destructive diagnostic methods (Bohrwiderstand, Ultraschall,
-  Endoskopie, Bohrkern, dendrochronology) with DIN citations; residual
-  capacity and damage assessment (Schadensbewertung) including DIN 68800
-  Gebrauchsklassen/Dauerhaftigkeitsklassen, safety cutback distances, and
-  the historic-timber-grading problem under DIN 4074/DIN EN 1995; and
-  repair/Ertüchtigung technique catalogs for roof feet, ridge joints,
-  purlins, Fachwerk (Fußschwelle, Ständerfuß, Ausrichtung, Altholz reuse),
-  Blockbau and Umgebindebau construction, with a full worked EC5
-  verification example. Use whenever a task involves an existing timber
-  roof, floor, half-timbered (Fachwerk), log (Blockbau) or Umgebinde
-  building — diagnosing damage, dating a connection or construction type,
-  or planning a substance-preserving repair — as opposed to sizing new
-  timber members, which is `timber-steel-design`, or the general
-  structural-assessment/Nachrechnung machinery, which is
-  `existing-structures-retrofit`.
+description: >-
+  Use for historic timber: moisture, fungi, insects, residual strength, Fachwerk, damp diagnosis, repair, joinery, Umgebindebau, fasteners, and conservation.
 ---
 
 # Timber Building Renovation (Holzbausanierung im Bestand)

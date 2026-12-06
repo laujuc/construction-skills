@@ -1,38 +1,7 @@
 ---
 name: sustainable-construction
-description: >
-  Lifecycle-based design and evaluation of buildings for DACH practice
-  (Nachhaltiges Bauen): life-cycle thinking with Ökobilanz module model
-  (A1–A3 manufacture, A4–A7 construction/installation, B1–B7 use, C1–C4
-  end-of-life, D benefits beyond boundary) per DIN EN 15978 / 15804+A2, EPDs
-  and generic national/building-epic database data sources, recyclate-content
-  and material-passport evidence; embodied-carbon factors per material with
-  numeric ranges and a comparison table (concrete ~200 kg CO2e/m³ with
-  low-carbon market variants, cement clinker factor ~0.67 and ~530 kg CO2/t,
-  SCM substitution potentials, steel/EAF vs BF, brick 94–227 kg/m³ by type,
-  timber with biogenic storage −712…−565 kg CO2e/m³ A1–A3, ~1 t CO2 stored per
-  m³, recarbonisation caveats); operational energy duties (GEG/GModG reference
-  building Qp ≤ 0.55, envelope ladder, heat demand by stock age, efficiency
-  house ladder, heat-pump + PV + battery sizing logic, district heat and
-  primary-energy factors), CO2 emission factors and pricing/shadow prices
-  (45 €/t BEHG, UBA ~250 €/t, 809 €/t intergenerational); resource and land
-  rules (sealing, ≥90 % C&D recovery for taxonomy-alignment, ≥70 % KrWG quota,
-  recycled-aggregate types and RC-concrete limits, secondary raw materials,
-  component reuse < 1 % reality); circularity by design (Design for
-  Disassembly, bolted/reversible connections, sortenrein separation, material
-  passports and resource pass); indoor environment and health (formaldehyde
-  0.06 mg/m³, carcinogenic-VOC 0.001 mg/m³, SVHC 0.1 %, radon ⚠ VERIFY,
-  mould-moisture coupling, legionella, CO2/Pettenkofer); comfort (summer heat
-  protection, thermal mass/core activation 25–30 W/m², daylight ≥ 1/8 NRF,
-  acoustics pointers); DGNB/BNB/QNG/LEED/BREEAM orientation as quality tool
-  (criteria families, not marketing); life-cycle costs (operation > 80 % of
-  spend, maintenance intervals, repair economy, Modernisierungspflichten and
-  Sanierung-vs-Neubau logic, static/dynamic comparison methods); a
-  trade-off resolution method (structure vs physics vs carbon vs cost with
-  mandatory disclosure) and decision-wise strategy matrices; a per-m²BGF
-  carbon-accounting quick template with honest uncertainty flags; common
-  greenwashing pitfalls; and phase-wise checklists. Every number carries a
-  tier (T1–T4) and time-sensitive values are flagged ⚠ VERIFY.
+description: >-
+  Use for LCA, EPDs, embodied and operational carbon, GEG duties, circularity, reuse, certification, taxonomy, retrofit, and DACH sustainability reporting.
 ---
 
 # Sustainable Construction (Nachhaltiges Bauen) — DACH Lifecycle Design

@@ -1,24 +1,7 @@
 ---
 name: roofing-waterproofing
-description: >
-  Dach- und Abdichtungskonstruktionen (roof and waterproofing construction) for houses in the
-  DACH norms frame. Pitched roofs (Steildach): covering logic and Regeldachneigung, ZVDH
-  Unterdeckung/Unterspannung/Unterdach class tables, batten/counter-batten stacking, eave,
-  verge, ridge, valley and penetration detailing, wind-driven-rain exposure groups, snow loads
-  incl. slide and snow-guard (Schneefanggitter) logic, covering dead-load tables. Flat roofs
-  (Flachdach): warm roof (Warmdach) and inverted roof (Umkehrdach) layer stacks complete with
-  layer functions, minimum falls (2 % / 3 % timber), upstands (Aufkantung) and fillets, joint
-  terminations, primary + emergency drainage, separation and protection layers, single-ply vs
-  multi-ply bituminous waterproofing per DIN 18531-18535 (DIN 18195 superseded - flagged).
-  Balconies, loggias and roof terraces on waterproofing; wet-room tanking (DIN 18534);
-  below-grade waterproofing - white tub (Weiße Wanne / WU-concrete) and black tub (Schwarze
-  Wanne) per DIN 18533 load cases; roof windows, light domes and daylight openings; dormers
-  and roof cut-outs (Dachgaube, Dacheinschnitt) with examples of local law; PV on roof
-  (loads, fire separations, BIPV watertightness proof); green/retention roofs. Airtightness
-  layer continuity (DIN 4108-7, GEG, n50); hygrothermal design (Glaser/DIN 4108-3 period
-  balance, roof sd-ratio rule, inverted-roof U surcharge, tapered-insulation U, timber flat-roof
-  state-of-the-art rules); maintenance/durability; worked examples; ranked failure patterns;
-  critical-dimension cheat sheet; design-review checklist; FreeCAD/BIM modelling guidance.
+description: >-
+  Use for pitched and flat roofs, dormers, membranes, drainage, insulation, vapour control, flashing, joints, DIN 18531-18535, and waterproofing.
 ---
 
 # Roofing & Waterproofing for Houses (DACH)

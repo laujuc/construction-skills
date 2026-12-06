@@ -1,27 +1,7 @@
 ---
 name: masonry-construction
-description: >
-  Load-bearing and enclosing masonry design and detailing per DIN EN 1996-1-1/-2/-3
-  (Eurocode 6) with the German National Annex: masonry unit groups (Hochlochziegel
-  HLz, Vollziegel, Kalksandstein KS, Porenbeton PB, Leicht-/Normalbeton LB/NB) with
-  gross sizes, density classes (RDK) and the fmk characteristic-compression-strength
-  grids per unit group x mortar group; mortar groups (Normalmörtel M2.5-M20,
-  Dünnbettmörtel DM, Leichtmörtel LM21/36); ULS design by the simplified method
-  (centered and eccentric compression, reduction factor cA/Phi, effective height
-  hef = rho*h, restraint classes, slenderness hef/tef <= 21, 3-storey applicability
-  limits) and general rules; shear walls (bond shear fv = fvk0 + 0.4*sigma_d with
-  friction + stock contribution, unpointed-joint reduction); partial/local bearing
-  (loaded-area spreading, confinement factor beta); bracing systems (cross walls,
-  diaphragms, ring anchor, plumbness imperfection); wall typologies (single-leaf
-  monolithic, two-leaf with cavity/Vormauerschale/Verblendschale, Kernschaal
-  <=15 cm, WDVS/ETICS, double wall, cellar wall prescriptive EN 1996-3); detailing
-  rules (bond and lap, joint thickness, ring beam position <=0.5 m from axis,
-  flat-lintel arch model, wall-tie density, movement-joint spacing 6-12 m per
-  unit type, plinth 30-50 cm above ground, cavity keep-clean rule); seismic
-  confinement routed to seismic-design; masonry physical-property tables
-  (lambda, RDK density classes, vapour mu, sound mass kg/m2, EI/REI fire
-  thicknesses); execution, labour and quantity figures; typical damage
-  catalogue; FreeCAD/IFC modelling notes; verification checklist.
+description: >-
+  Use for EC6 masonry: unit and mortar classes, wall stability, shear walls, openings, lintels, anchors, tolerances, moisture, acoustics, and DACH detailing.
 ---
 
 # Masonry Construction (Mauerwerksbau) — EN 1996 + German NA

@@ -1,30 +1,7 @@
 ---
 name: construction-detailing
-description: >
-  Baukonstruktionsdetails — the joint- and layer-grammar that connects every building system
-  into continuous build-ups (Schichtaufbauten). Layer logic: Trag-, Dämm-, Dicht-, Schutz- and
-  Nutzungsschichten; Schale vs Schicht; ordering rules (vapour control warm-inside / weather
-  tight outside, insulation always outside the load-bearing shell, capillary breaks, staggered
-  layer joints / Entflechtung); multi-stage vs single-stage sealing (Stufigkeit). Connection
-  grammar: Form-/Stoff-/Kraftschluss per direction, joint alphabet (butt, lap, rebate, tongue,
-  raised/Aufkantung), the three closed-joint sealing principles (bond, flank-adherent sealant,
-  compressed gasket), capillary-joint hazard. Movement and structural joints: expansion-joint
-  spacing and width logic, waterstops at construction joints (Arbeitsfuge/Dichtungsband),
-  outer-leaf joints at corners. Tolerances and setting-out: Achsmaß/Rohbaumaß, modular grid
-  (12.5 cm / 1 M = 100 mm), planned adjustment zones, DIN 18202/18203 flags. Junction
-  detailing: wall-footing/plinth (30–50 cm splash continuation, horizontal barrier,
-  Perimeterdämmung, black/white tub transition), wall-slab (bearing + ring anchor + acoustic
-  flanking), wall-window (Dichtungsstufen inside-airtight/outside-rain-open logic, mounting
-  depth, flank insulation), wall-roof (eave, knee-wall gable, parapet), roof-wall upstands and
-  ballast terminations, floor-screed (floating build-up, edge strips, joint grid, heating
-  screed), balcony/loggia (thermal break strategies, falls, drainage redundancy), internal
-  walls (bond, lintels, top-down erection, installation zones), penetrations (sleeves, sealing
-  collars). Buildability sequencing (what must exist before what), worked junction
-  walk-throughs with numbers, detail QC checklists, FreeCAD modelling of layered walls (void
-  extrusions + layer objects, IFC Pset propagation), failure gallery (thermal bridges, trapped
-  moisture, acoustic flanking, joint failures) with fixes. Cross-referenced to
-  roofing-waterproofing, openings-windows-doors, building-physics-thermal-moisture,
-  building-acoustics, masonry-construction, concrete-detailing, structural-systems.
+description: >-
+  Use for building junctions and layer build-ups, thermal and moisture continuity, air barriers, joints, tolerances, movement, and waterproofing interfaces.
 ---
 
 # Construction Detailing — Build-Up Logic and Junction Grammar (DACH)

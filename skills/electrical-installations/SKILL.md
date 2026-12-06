@@ -1,50 +1,7 @@
 ---
 name: electrical-installations
-description: >
-  Electricity, wiring and electronics for building or renovating a house in
-  DACH practice, sized from DIN VDE 0100 / DIN 18015 / DIN EN 62305 / DIN EN
-  12464 rules (distilled from Kasikci "Planung von Elektroanlagen", Bohne
-  "Gebäudetechnik", Fischer "Elektrotechnik", Böker "Grundlagen der elektrischen
-  Energietechnik"). Covers: house-relevant electrical fundamentals (three-phase
-  P=√3·U·I·cosφ, body-current zones & 50 V touch voltage, transformer u_k%,
-  motor starting 5–8·I_N, semiconductor/driver/relay electronics, battery
-  chemistries); supply & earthing (voltage levels, Hausanschluss/meter/HAK,
-  TN-C-S vs TN-S vs TT vs IT with disconnection matrices and the Zs ≤ U0/(5·I_n)
-  ready reckoners, PEN-split rule, equipotential bonding sizes, DIN 18014
-  foundation electrode — the irreversible pre-pour items); load planning
-  (device connected-load tables, DIN 18015-2 circuit counts 3–7, RAL-RG 678
-  equipment levels, diversity-factor tables, Ik'' short-circuit estimate,
-  voltage-drop and thermal cable checks with worked examples); distribution
-  boards (niches per DIN 18013/43870/43871, 18 mm rail system, D0/NH fuses,
-  MCB B/C/K/Z, RCD types AC/A/F/B and the no-single-central-30-mA rule, SPD
-  T1/T2/T3 cascade per VDE 0100-443); cable types & wiring methods (NYM/NYY/
-  H07V-U/NYIF/NHXH-E30 decoder, DIN 18015-3 installation zones with all
-  dimensions, conduit vs plaster-embedded, separations to data/gas/water);
-  room protection (bathroom zones 0–3, IP matrix, SELV, kitchen heights,
-  laundry/garage/exterior, construction-site supply per VDE 0100-704);
-  lightning & surge (EN 62305 classes I–IV with mesh/sphere/down-conductor
-  spacing, separation distance s=ki·kc/km·l, bonding bar, cascade Up ladder);
-  lighting engineering (lumen method n=Em·A/(Φ·ηLB·ηR) with MF and ηR tables,
-  room index, UGR/BAP glare rules, EN 12464-1 lux anchors, lamp/LED data,
-  DALI/KNX dimming, emergency lighting per EN 1838); PV/battery/EV/small-wind
-  (cell physics & efficiency, yield 850–1050 kWh/kWp·a, −0.4%/K, string Voc
-  cold check, VDE-AR-N 4105/4110, storage AC/DC coupling, wallbox RCD type B /
-  A+6mA, duct duties per current building law); house networks & automation
-  (APL/APG, Cat 5e→7A and fibre, ≤90 m links, pipe rules, KNX/DALI/PoE,
-  door intercom ≥3 WE, smoke alarms DIN 14676, EMA grades, smart metering);
-  existing installations & renovation (legacy colour codes, TN-C conversion,
-  trust-protection doctrine, upgrade priority ladder, VDE 0100-610/0105-100
-  test sequence incl. ≥1 MΩ and RCD trip times); one full worked single-family
-  example (loads → circuits → Zs → Δu → RCD plan → PV strings → IFC export
-  map); and a complete IFC-for-ELT chapter: verified IFC4.3 entity map
-  (IfcElectricDistributionBoard, IfcProtectiveDevice incl. CIRCUITBREAKER/
-  VARISTOR, IfcSwitchingDevice, IfcOutlet/IfcJunctionBox, IfcCableSegment with
-  the full Pset_CableSegment* property list + Qto lengths, IfcLightFixture/
-  IfcLamp, IfcSensor/IfcActuator, IfcSolarDevice, IfcElectricFlowStorageDevice),
-  Pset_ElectricalDeviceCommon, IfcDistributionPort topology, the
-  no-circuit-entity convention (IfcGroup + Pset_Circuit_Ext), ELT IDS rules
-  and an IfcOpenShell recipe. Use whenever a house task touches electrical
-  supply, wiring, protection, lighting, renewables, ICT or electrical BIM data.
+description: >-
+  Use for DACH house electrical design: VDE circuits, RCD/MCB/SPD, earthing, TN/TT/IT systems, loads, cable routes, bathrooms, lighting, PV, EVSE, KNX, and networks.
 ---
 
 # Electrical Installations & Electronics for Building Houses (DACH) — ELT Discipline Skill

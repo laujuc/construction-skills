@@ -1,26 +1,7 @@
 ---
 name: ifc-model-validation
-description: >
-  Maschinelle Prüfung und Absicherung von IFC-Modellen (DACH-Hochbau) — die
-  Verifikationsschleife für automatisiert bzw. skriptgesteuert erzeugte
-  Gebäudemodelle: vierstufige Prüfkette (STEP-Syntax → EXPRESS-Schema →
-  normative buildingSMART-Regeln → IDS-Informationsanforderungen) mit der
-  Angabe, was jede Stufe fängt und was sie nicht fängt; vollständige
-  IDS-1.0-Referenz (ids.xsd-Struktur, Metadaten, die sechs Facets Entity /
-  Attribute / Classification / Property / Material / PartOf mit ihren
-  Parametern, Kardinalität in Applicability und Requirements, Complex
-  Restrictions, dataType-Liste, SI-Einheitenzwang, Gleichheitstoleranz
-  1.0e-6) samt fertigem DACH-Startsatz an Spezifikationen; Regelfamilien der
-  buildingSMART-Gherkin-Regeln (ALB/ALS/SPS/GEM/BLT/PSE/QTY/PJS/OJT/GRF …)
-  mit Hochbau-Filter und den Regeln, an denen generierte Modelle typisch
-  scheitern; Werkzeugkette und Aufrufe (ifcopenshell.validate, ifctester mit
-  Console-/Json-/Html-/Ods-/Bcf-Reporter, IDS-Audit-Tool, ifcpatch-Rezepte,
-  bS Validation Service); Befund→Reparatur-Zuordnung; Abbruch- und
-  Freigabekriterien (Quality Gates) für den Autorenzyklus Modellieren →
-  Exportieren → Prüfen → Reparieren. Use when an IFC export must be proven
-  correct rather than assumed correct, when writing or reading an .ids file,
-  when a model checker reports failures, or when building an automated
-  author-check-repair loop around FreeCAD/IFC model generation.
+description: >-
+  Use to validate IFC exports: syntax, schema, normative and IDS rules, ifcopenshell.validate, ifctester, ifcpatch, quality gates, repair loops, and model acceptance.
 ---
 
 # IFC-Modellprüfung und Prüfwerkzeuge

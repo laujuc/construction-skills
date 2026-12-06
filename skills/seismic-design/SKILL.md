@@ -1,34 +1,7 @@
 ---
 name: seismic-design
-description: >
-  Earthquake-resistant design of buildings in the Eurocode 8 mindset for the DACH
-  region (Germany: DIN EN 1998-1 + Nationaler Annexe/NA, DIN EN 1998-5; low-to-moderate
-  seismicity): hazard framing without inventing map values (ag from the NA zoning map,
-  ground classes A-E, importance factor gamma_I), behaviour factor q and ductility
-  classes DCM/DCH, base-shear logic V_B = Se(T1)/q * lambda * W with VERIFY flags on
-  every exact coefficient, plan/elevation regularity audit (eccentricity e/r thresholds,
-  storey-stiffness ratios, mass, diaphragm, re-entrant corners, soft-storey and torsional
-  rules stated as EC8 logic), load path and floor/roof diaphragm design (chord and
-  drag-collector forces C = w*L^2/(8b) style statics, ring-anchor/Ringanker trigger list,
-  stiffness-proportional load sharing V_i = I_i/SigmaI * F, system shear-centre and core
-  placement rules), bracing-system selection (shear walls vs frames vs dual; longest
-  discs perpendicular to largest facade), confined-masonry detailing for digested
-  European/German practice (tie columns/Randglieder, ring beams/Ringbalken, masonry-first
-  construction sequence, opening rules), ductile RC detailing concepts (strong
-  column-weak beam, confinement, capacity-design shear — all VERIFY vs EN 1998-1/NA),
-  connection and continuity discipline (Formschluss/Kraftschluss/Stoffschluss matrix,
-  shortest force path, mechanical anchors in cracked concrete at concept level with
-  VERIFY to EN 1992-4), non-structural design (parapets, boundary walls, WDVS/ETICS
-  cladding, drift-sensitive partitions), site effects (ground classes, topography,
-  liquefaction screening), foundation continuity, retrofit triage for unreinforced-
-  masonry stock per DIN EN 1998-3 logic, a worked shear-wall example (stiffness
-  distribution + in-plane shear check), a plan-quality regularity audit an agent can run
-  on any plan including FreeCAD geometry queries via neka-nat/freecad-mcp, and a
-  red-flag list. Prominent caveat: in Germany seismic design is required per
-  DIN EN 1998-1/NA with its own zoning (Germany low-to-moderate; the NA's acceleration
-  values must be looked up — never invented); for a design agent this skill is primarily
-  a plan-configuration and detail-regularity checklist discipline, not a substitute for
-  the Tragwerksplaner.
+description: >-
+  Use for EC8 seismic design: configuration, regularity, ductility, behaviour factors, masonry and RC detailing, diaphragms, connections, bracing, and documentation.
 ---
 
 # Earthquake-Resistant Design — Eurocode 8 Mindset (DACH Focus)

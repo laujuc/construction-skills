@@ -22,6 +22,8 @@
   ],
   "files": [
     "skills/",
+    ".agents/",
+    ".vibe/",
     "AGENTS.md",
     "README.md",
     "LICENSE"
